@@ -20,3 +20,6 @@ Thumbs.db
 
 # Copyrighted source book
 data/raw/J. K. Rowling - Harry Potter 2 - The Chamber Of Secrets.txt
+
+# Processed copyrighted book text
+data/processed/*.txt
