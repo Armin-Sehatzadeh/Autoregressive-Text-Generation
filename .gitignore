@@ -26,3 +26,6 @@ data/processed/*.txt
 
 # Trained model checkpoints
 outputs/models/*.pt
+
+# Generated text outputs
+outputs/generated_texts/*.txt
