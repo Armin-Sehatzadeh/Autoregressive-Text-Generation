@@ -144,7 +144,7 @@ Python 3.10 or later is recommended.
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/Armin-Sehatzadeh/Autoregressive-Text-Generation.git
 cd Autoregressive-Text-Generation
 ```
 
